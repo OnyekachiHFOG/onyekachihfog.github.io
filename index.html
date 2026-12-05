@@ -1,1 +1,691 @@
-Welcome to My Website!
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Onyekachi Nzedinma | Cybersecurity Portfolio</title>
+
+<meta name="description" content="The professional portfolio of Onyekachi Nzedinma, an aspiring Cybersecurity Analyst with experience in operations, aviation and leadership.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #263247;
+    line-height: 1.7;
+}
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #60b8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60b8ff;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101d35, #173e65);
+    color: white;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+    min-height: 470px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #60b8ff;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #e0e8f3;
+}
+
+.profile-photo {
+    width: 245px;
+    height: 245px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #60b8ff;
+    background: #dce8f5;
+}
+
+.button {
+    display: inline-block;
+    background: #1688dc;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px 8px 5px 0;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #0867ae;
+}
+
+.button-outline {
+    background: transparent;
+    border: 1px solid white;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    color: #142b4b;
+    font-size: 29px;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: white;
+}
+
+.about p {
+    max-width: 950px;
+    margin-bottom: 15px;
+}
+
+.skills-grid,
+.projects-grid,
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 9px;
+    box-shadow: 0 3px 15px rgba(20, 43, 75, 0.07);
+    border: 1px solid #e7edf5;
+}
+
+.card h3 {
+    color: #155b96;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.skills {
+    background: #eef3f9;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tags span {
+    background: #dceafa;
+    color: #174b7d;
+    padding: 9px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.projects {
+    background: white;
+}
+
+.experience {
+    background: #eef3f9;
+}
+
+.experience-item {
+    margin-bottom: 27px;
+    padding-left: 20px;
+    border-left: 3px solid #1688dc;
+}
+
+.experience-item h3 {
+    color: #155b96;
+}
+
+.education {
+    background: white;
+}
+
+.education-item {
+    margin-bottom: 23px;
+}
+
+.contact {
+    background: #101d35;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact a {
+    color: #60b8ff;
+    text-decoration: none;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+footer {
+    background: #091426;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .profile-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    section {
+        padding: 48px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ONYEKACHI NZEDINMA</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p>WELCOME TO MY PROFESSIONAL PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Onyekachi Nzedinma</span></h1>
+
+        <h2>Aspiring Cybersecurity Analyst | IT Professional</h2>
+
+        <p>
+            I am building a career in cybersecurity, with a strong
+            interest in protecting digital environments, understanding
+            network security and helping organizations stay secure.
+            My professional journey combines technical learning,
+            operational experience, problem-solving and leadership.
+        </p>
+
+        <a href="#about" class="button">Get to Know Me</a>
+
+        <a href="resume.pdf" class="button button-outline" target="_blank">
+            View My Resume
+        </a>
+
+    </div>
+
+    <img src="profile.jpg"
+         alt="Professional photograph of Onyekachi Nzedinma"
+         class="profile-photo">
+
+</section>
+
+
+<!-- ABOUT ME -->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        My name is Onyekachi Nzedinma, and I am based in Regina,
+        Saskatchewan, Canada. I am an aspiring cybersecurity
+        professional currently pursuing a Diploma in Cyber Security
+        at ABM College.
+    </p>
+
+    <p>
+        My journey into technology is built on a diverse professional
+        background. I previously worked in aviation operations, where
+        accuracy, communication, coordination and quick decision-making
+        were essential. I have also gained valuable experience in
+        customer service, retail operations and team leadership.
+    </p>
+
+    <p>
+        These experiences have helped me develop a practical approach
+        to solving problems, working with people, managing
+        responsibilities and handling challenging situations.
+    </p>
+
+    <p>
+        My decision to transition into cybersecurity comes from my
+        growing interest in technology and the importance of protecting
+        information and digital infrastructure. I am developing my
+        knowledge of networking, operating systems, security principles
+        and technical support.
+    </p>
+
+    <p>
+        I believe cybersecurity requires more than technical knowledge.
+        It also requires curiosity, discipline, continuous learning,
+        attention to detail and the ability to think critically.
+        These are qualities I continue to develop through my studies
+        and practical exercises.
+    </p>
+
+    <p>
+        My goal is to grow into a skilled cybersecurity professional
+        and contribute to an organization where I can help identify
+        risks, strengthen security and protect digital assets.
+    </p>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="skills" id="skills">
+
+    <h2 class="section-title">Technical Skills & Competencies</h2>
+
+    <p style="margin-bottom:25px;">
+        My current technical knowledge and developing areas of expertise include:
+    </p>
+
+    <div class="skill-tags">
+        <span>Cybersecurity Fundamentals</span>
+        <span>Computer Networking</span>
+        <span>Network Security</span>
+        <span>Windows Operating System</span>
+        <span>Linux Fundamentals</span>
+        <span>IT Support</span>
+        <span>TCP/IP</span>
+        <span>DNS & DHCP</span>
+        <span>Wireshark</span>
+        <span>Packet Tracer</span>
+        <span>Zenmap / Nmap</span>
+        <span>PowerShell Fundamentals</span>
+        <span>Firewalls</span>
+        <span>Access Control</span>
+        <span>Password Security</span>
+        <span>Multi-Factor Authentication</span>
+        <span>Incident Response Fundamentals</span>
+        <span>Risk Management</span>
+        <span>Problem Solving</span>
+        <span>Technical Documentation</span>
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+    <h2 class="section-title">Projects & Practical Learning</h2>
+
+    <p style="margin-bottom:25px;">
+        I believe that learning technology requires both theoretical
+        understanding and practical application. Here are some of
+        the areas I have explored through my cybersecurity studies
+        and technical assignments.
+    </p>
+
+    <div class="projects-grid">
+
+        <div class="card">
+            <h3>Network Security & Analysis</h3>
+            <p>
+                Learning how computer networks communicate, how
+                network traffic is analysed and how tools such as
+                Wireshark and Cisco Packet Tracer support network
+                troubleshooting and security learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Password Security & MFA</h3>
+            <p>
+                Exploring strong password practices, multi-factor
+                authentication, phishing risks, account recovery
+                weaknesses and ways to improve account protection.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Incident Response & Recovery</h3>
+            <p>
+                Studying incident investigation, evidence preservation,
+                disaster recovery planning and the importance of
+                protecting organizational information during
+                security incidents.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Network Discovery & Security Tools</h3>
+            <p>
+                Developing familiarity with network discovery and
+                security assessment concepts using tools such as
+                Zenmap and Nmap in a learning environment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Windows & Linux Administration</h3>
+            <p>
+                Building knowledge of operating system management,
+                user accounts, permissions, system configuration
+                and basic security practices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Cybersecurity Research</h3>
+            <p>
+                Exploring zero trust, secure authentication,
+                vulnerability management, cloud security concepts
+                and the responsibilities of cybersecurity teams.
+            </p>
+        </div>
+
+    </div>
+
+    <p style="margin-top:25px;">
+        These projects represent my learning and developing practical
+        experience. I will continue updating this section as I complete
+        more hands-on labs and independent projects.
+    </p>
+
+</section>
+
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<section class="experience" id="experience">
+
+    <h2 class="section-title">Professional Experience</h2>
+
+    <p style="margin-bottom:30px;">
+        My previous professional experience has given me transferable
+        skills that are valuable in the technology and cybersecurity
+        industry.
+    </p>
+
+    <div class="experience-item">
+
+        <h3>Assistant Restaurant Manager</h3>
+
+        <p><strong>Save-On-Foods | Regina, Saskatchewan</strong></p>
+
+        <p>April 2026 – Present</p>
+
+        <p>
+            Support daily restaurant operations, coordinate team
+            activities, maintain service standards and help deliver
+            positive customer experiences. This position continues
+            to strengthen my leadership, communication, decision-making
+            and problem-solving abilities.
+        </p>
+
+    </div>
+
+    <div class="experience-item">
+
+        <h3>Store Clerk</h3>
+
+        <p><strong>Save-On-Foods | Regina, Saskatchewan</strong></p>
+
+        <p>June 2023 – March 2026</p>
+
+        <p>
+            Supported store operations, assisted customers,
+            coordinated with colleagues and contributed to efficient
+            daily activities. Developed strong attention to detail,
+            teamwork and customer service skills.
+        </p>
+
+    </div>
+
+    <div class="experience-item">
+
+        <h3>Junior Flight Operations Officer</h3>
+
+        <p><strong>Aero Contractors | Nigeria</strong></p>
+
+        <p>November 2018 – January 2023</p>
+
+        <p>
+            Supported flight operations through planning,
+            communication, monitoring and coordination.
+            Worked in an environment where safety, accuracy,
+            operational awareness and timely decisions were
+            essential.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+    <h2 class="section-title">Education & Certifications</h2>
+
+    <div class="education-item">
+        <h3>Diploma in Cyber Security</h3>
+        <p><strong>ABM College, Calgary Campus</strong></p>
+        <p>2026 – In Progress</p>
+        <p>
+            Areas of study include network security, cybersecurity
+            fundamentals, information security, ethical hacking,
+            risk management and digital forensics.
+        </p>
+    </div>
+
+    <div class="education-item">
+        <h3>Bachelor of Science in Physics & Astronomy</h3>
+        <p><strong>University of Nigeria, Nsukka</strong></p>
+        <p>2012</p>
+        <p>
+            Developed analytical thinking, research, mathematical
+            reasoning and problem-solving abilities.
+        </p>
+    </div>
+
+    <div class="education-item">
+        <h3>Flight Operations Training</h3>
+        <p><strong>Universal School of Aviation, Lagos, Nigeria</strong></p>
+        <p>2018</p>
+        <p>Basic and Advanced Flight Dispatch / Flight Operations.</p>
+    </div>
+
+    <div class="education-item">
+        <h3>First Aid & CPR</h3>
+        <p><strong>St. John Ambulance, Regina</strong></p>
+        <p>June 2023</p>
+    </div>
+
+</section>
+
+
+<!-- CAREER GOALS -->
+
+<section class="skills">
+
+    <h2 class="section-title">My Career Direction</h2>
+
+    <p>
+        I am interested in opportunities that will allow me to
+        develop professionally within the cybersecurity and IT
+        industry.
+    </p>
+
+    <div class="skills-grid" style="margin-top:25px;">
+
+        <div class="card">
+            <h3>Cybersecurity Analyst</h3>
+            <p>
+                Developing the skills required to monitor systems,
+                understand threats and support security operations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>IT Support</h3>
+            <p>
+                Interested in troubleshooting, technical support,
+                system administration and user assistance.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Continuous Learning</h3>
+            <p>
+                Committed to practical labs, professional development
+                and industry-recognized cybersecurity certifications.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>
+        Thank you for taking the time to visit my professional portfolio.
+    </p>
+
+    <p>
+        I welcome opportunities to connect with cybersecurity
+        professionals, IT teams, recruiters and organizations
+        interested in emerging talent.
+    </p>
+
+    <p>
+        <strong>Location:</strong> Regina, Saskatchewan, Canada
+    </p>
+
+    <p>
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/onyekachi-nzedinma-ab86b8281/"
+           target="_blank">Visit my LinkedIn Profile</a>
+    </p>
+
+    <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/OnyekachiHFOG"
+           target="_blank">Visit my GitHub Profile</a>
+    </p>
+
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+    </p>
+
+</section>
+
+
+<footer>
+    <p>© 2026 Onyekachi Nzedinma | Professional Cybersecurity Portfolio</p>
+    <p>Learning. Growing. Protecting the Digital World.</p>
+</footer>
+
+</body>
+</html>
